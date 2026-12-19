@@ -1,5 +1,12 @@
 # Star Words CI/CD Research
 
+## Research Paper
+
+UVA graduate research comparing manual and GitHub Actions
+deployments to Windows Server/IIS.
+
+[Read the full research paper (PDF)](Laura_Collins_CICD_Research.pdf)
+
 ## Project Title
 
 Measuring the Efficiency of CI/CD Pipeline Automation for Cloud Application Deployment: A Case Study Using the Star Words Application
