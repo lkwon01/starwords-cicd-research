@@ -5,7 +5,7 @@
 UVA graduate research comparing manual and GitHub Actions
 deployments to Windows Server/IIS.
 
-[Read the full research paper (PDF)](Laura_Collins_CICD_Research.pdf)
+[Read the full research paper (Word document)](https://github.com/lkwon01/starwords-cicd-research/blob/main/A_Quantitative_Study_Manual_vs_GitHub_Actions_final.docx)
 
 ## Project Title
 
